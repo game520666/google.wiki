@@ -1,0 +1,34 @@
+**如何安装谷歌商店， 下载游戏**
+
+
+***
+
+喜欢玩吃鸡老铁们，我在韩服等你们咯 。。。。
+
+![](https://res.cloudinary.com/drvlvxidz/image/upload/v1580562241/tt-Github/VPN/Picture1_i3jake.jpg)
+
+<br/><br/>
+
+这里给大家汇总了些装谷歌商店需要的软件， 可以自己去应用宝下载。<br/>
+VPN 可以用免费的 , 但是有的时候连的上有时候比较困难。
+         
+* [GO谷歌安装器](https://sj.qq.com/myapp/detail.htm?apkName=com.goplaycn.googleinstall) 	
+* [谷歌浏览器chrome](https://sj.qq.com/myapp/detail.htm?apkName=com.android.chrome)   
+* [连外网的VPN 软件](https://github.com/running-man25/vpn-fanqiang/wiki)
+
+<br/><br/>
+
+如果不清楚如何安装谷歌商店的， 或者注册装好，或者链接VPN 的
+这里再罗列下.  有空到时候再更新啦 ...
+
+1.  准备工作  		
+
+2.  确定自己的手机是否装有谷歌服务框架
+
+3.  下载谷歌商店            
+
+4.  注册谷歌账号                   
+	
+5.  下载游戏 
+
+
