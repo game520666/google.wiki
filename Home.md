@@ -31,4 +31,15 @@ VPN 可以用免费的 , 但是有的时候连的上有时候比较困难。
 	
 5.  下载游戏 
 
+<br/><br/>
 
+## 点赞分享	
+
+**点赞**  如果觉得有帮助，欢迎也注册个Github, 点个赞  (请点GitHub右上角的star)
+	
+**分享** 可以分享给周边的朋友.  本页二维码 
+
+![](https://res.cloudinary.com/drvlvxidz/image/upload/v1580563443/tt-Github/game/qr-code_rx0nmd.jpg)
+
+
+如果还不清楚就Email 我好了:   **game520666@gmail.com** 
