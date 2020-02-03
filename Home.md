@@ -36,7 +36,7 @@ VPN 可以用免费的 , 人用的多的时候会比较慢。
 
 3.  下载谷歌商店        <br/>    
          ![](https://res.cloudinary.com/drvlvxidz/image/upload/v1580736126/tt-Github/game/002_fzjwsv.png)
-        
+        <br/> 
          安装完谷歌商店， 这个时候还连不上谷歌，而且也下载不了游戏。需要有谷歌账号
 
 4.  注册谷歌账号        <br/>            
