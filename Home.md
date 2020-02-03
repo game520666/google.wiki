@@ -12,7 +12,7 @@
 # 这里给大家汇总了些装谷歌商店需要的软件 
 
 可以自己去应用宝下载。<br/>
-VPN 可以用免费的 , 但是有的时候连的上有时候比较困难。
+VPN 可以用免费的 , 人用的多的时候会比较慢。
          
 * [GO谷歌安装器](https://sj.qq.com/myapp/detail.htm?apkName=com.goplaycn.googleinstall) 	
 * [谷歌浏览器chrome](https://sj.qq.com/myapp/detail.htm?apkName=com.android.chrome)   
