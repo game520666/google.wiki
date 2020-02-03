@@ -28,7 +28,7 @@ VPN 可以用免费的 , 人用的多的时候会比较慢。
 1.  准备工作 <br/> 		
 安卓手机， GO谷歌安装器 ， 谷歌浏览器chrome， 能连上国外网络<br/> 
 
-2.  确定自己的手机是否装有谷歌服务框架
+2.  确定自己的手机是否装有谷歌服务框架 <br/>
         在 “设置”-“应用管理”-“显示系统进程”,    搜索“Google”
          ![](https://res.cloudinary.com/drvlvxidz/image/upload/v1580675003/tt-Github/game/001_qcq0p2.png)
         <br/> 
