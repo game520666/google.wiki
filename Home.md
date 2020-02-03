@@ -3,7 +3,7 @@
 
 ***
 
-喜欢玩吃鸡老铁们，我在韩服等你们咯 。。。。
+
 
 ![](https://res.cloudinary.com/drvlvxidz/image/upload/v1580562241/tt-Github/VPN/Picture1_i3jake.jpg)
 
