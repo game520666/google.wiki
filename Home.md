@@ -16,7 +16,7 @@ VPN 可以用免费的 , 人用的多的时候会比较慢。
          
 * [GO谷歌安装器](https://sj.qq.com/myapp/detail.htm?apkName=com.goplaycn.googleinstall) 	
 * [谷歌浏览器chrome](https://sj.qq.com/myapp/detail.htm?apkName=com.android.chrome)   
-* [连外网的 软件](https://github.com/running-man25/vpn-fanqiang/wiki)
+* [连外网的 软件](https://github.com/running-man25/speedup/wiki)
 
 <br/><br/>
 
