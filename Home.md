@@ -53,5 +53,3 @@
 
 ![](https://res.cloudinary.com/drvlvxidz/image/upload/v1580563443/tt-Github/game/qr-code_rx0nmd.jpg)
 
-
-如果还不清楚就Email 我好了:   **game520666@gmail.com** 
